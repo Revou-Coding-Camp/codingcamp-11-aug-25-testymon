@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduSphere - Learning Center</title>
+  <meta name="description" content="EduSphere - kursus praktis, project-based learning, dan mentorship dari praktisi industri." />
+  <meta property="og:title" content="EduSphere - Learning Center" />
+  <meta property="og:description" content="Belajar praktis, bangun portofolio nyata, dibimbing mentor industri." />
+  <link rel="icon" href="/favicon.ico" />
+  <!-- Improved typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <!-- Top Bar (mockup browser chrome) -->
+  <div class="topbar">
+    <div class="brand">
+      <!-- LOGO: flat minimalis (SVG, tidak ada tulisan) -->
+      <a href="#home" class="logo" aria-label="Go to Home" title="Home">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <!-- head -->
+          <circle cx="50" cy="30" r="16" class="logo-head"></circle>
+          <!-- body/check -->
+          <path d="M30 52 Q50 75 70 52 A10 10 0 0 0 56 38 L50 45 L44 38 A10 10 0 0 0 30 52Z" class="logo-body"/>
+        </svg>
+      </a>
+      <span class="fake-address-bar">Edusphere.com</span>
+    </div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#profile">Our Profile</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Message Us</a>
+    </nav>
+  </div>
+
+  <!-- Hero / Welcome -->
+  <header id="home" class="hero section">
+    <div class="container">
+      <h1 id="welcomeTitle">Hi, Welcome to Edusphere</h1>
+      <p class="lead">Platform pembelajaran terapan yang menghubungkan teori dengan praktik industri nyata</p>
+      
+      <!-- input nama cepat di hero -->
+      <div class="hero-input">
+        <label for="heroName" class="sr-only">Nama</label>
+        <input id="heroName" type="text" placeholder="Masukkan nama kamu..." aria-label="Masukkan nama" />
+        <button id="heroSet" class="btn" type="button">Set Name</button>
+        <button id="fillForm" class="btn small" type="button">Fill name to form</button>
+        <button id="heroCTA" class="btn primary" type="button">Mulai Kursus</button>
+        <button id="quickSignup" class="btn" type="button">Daftar Cepat</button>
+      </div>
+      
+      <div class="hero-blank">
+        <div class="poster-card hero-poster">
+          <div class="poster-media" aria-hidden="true">
+            <svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                  <stop offset="0" stop-color="#4f46e5"/>
+                  <stop offset="1" stop-color="#06b6d4"/>
+                </linearGradient>
+                <linearGradient id="g2" x1="0" x2="1">
+                  <stop offset="0" stop-color="#3b82f6"/>
+                  <stop offset="1" stop-color="#8b5cf6"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="180" height="180" rx="20" fill="url(#g1)" opacity="0.1"/>
+              <g transform="translate(30,28)" fill="none" stroke="url(#g2)" stroke-width="2.5">
+                <path d="M10 80 L50 60 L90 80" stroke="url(#g2)" stroke-width="3" fill="url(#g2)" opacity="0.1"/>
+                <ellipse cx="50" cy="32" rx="25" ry="12" stroke="url(#g2)"/>
+                <path d="M25 32 C25 8,75 8,75 32" stroke="url(#g2)"/>
+                <circle cx="50" cy="32" r="5" fill="url(#g2)"/>
+                <!-- Add some decorative elements -->
+                <circle cx="20" cy="70" r="3" fill="url(#g2)" opacity="0.6"/>
+                <circle cx="80" cy="70" r="3" fill="url(#g2)" opacity="0.6"/>
+                <path d="M40 100 Q50 110 60 100" stroke="url(#g2)" opacity="0.4" stroke-width="2"/>
+              </g>
+            </svg>
+          </div>
+          <div class="poster-body">
+            <h3>Explore EduSphere</h3>
+            <p class="poster-sub">Belajar praktis • Project-based • Mentor industri</p>
+            <ul class="poster-features">
+              <li>Materi langsung pakai di lapangan</li>
+              <li>Proyek nyata &amp; portofolio</li>
+              <li>Mentorship dari praktisi</li>
+              <li>Kurikulum terukur &amp; terstruktur</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+
+  <!-- Our Headquarter (interactive profile) -->
+  <section id="profile" class="section">
+    <div class="container profile-section">
+      <h2>Company Profile</h2>
+      <p class="lead">EduSphere adalah pusat pembelajaran terapan yang membantu pelajar dan profesional mempercepat keterampilan yang relevan dengan kebutuhan industri saat ini. Kami menyelenggarakan kursus singkat, workshop berbasis proyek, dan program mentorship bersama praktisi—semua bertujuan menghasilkan portofolio nyata dan kemampuan yang siap pakai.</p>
+
+      <div class="profile-grid">
+        <div class="profile-main">
+          <div class="profile-cards">
+            <article class="profile-card" tabindex="0">
+              <div class="card-head">
+                <h3>Tentang EduSphere</h3>
+                <button class="profile-toggle" aria-expanded="false">Detail</button>
+              </div>
+              <div class="card-details" hidden>
+                  <p>Didirikan untuk menjembatani jurang antara teori akademis dan praktik industri, EduSphere menghadirkan materi yang singkat namun mendalam. Setiap modul dirancang agar peserta langsung mengerjakan proyek konkret, menerima umpan balik mentor, dan meninggalkan kursus dengan contoh kerja nyata di portofolio mereka.</p>
+                </div>
+            </article>
+
+            <article class="profile-card" tabindex="0">
+              <div class="card-head">
+                <h3>Visi &amp; Misi</h3>
+                <button class="profile-toggle" aria-expanded="false">Detail</button>
+              </div>
+              <div class="card-details" hidden>
+                <p><strong>Visi:</strong> Menjadi ekosistem pembelajaran yang mendorong setiap peserta menjadi profesional yang percaya diri dan produktif.<br/><strong>Misi:</strong> menghadirkan kurikulum terukur, akses ke mentor praktisi, dan jalur pembelajaran yang memprioritaskan pengalaman langsung melalui proyek nyata sehingga lulusan siap menghadapi tantangan dunia kerja.</p>
+              </div>
+            </article>
+
+            <article class="profile-card" tabindex="0">
+              <div class="card-head">
+                <h3>Kurikulum &amp; Metode</h3>
+                <button class="profile-toggle" aria-expanded="false">Detail</button>
+              </div>
+              <div class="card-details" hidden>
+                <p>Kurikulum kami tersusun dalam modul-modul terstruktur dengan proyek akhir yang nyata di setiap tahap. Metode pembelajaran menggabungkan materi singkat, latihan hands-on, review mentor, dan peer feedback. Setelah menyelesaikan program, peserta menerima rekomendasi pengembangan lanjutan dan panduan dokumentasi portofolio untuk meningkatkan peluang karier.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="profile-side" aria-labelledby="contactHeading">
+          <h3 id="contactHeading">Kontak &amp; Informasi</h3>
+          <p class="muted">Pertanyaan, kemitraan, atau demo? Hubungi kami langsung:</p>
+          <div class="contact-card">
+            <p><strong>Email</strong></p>
+            <div class="contact-line"><a href="mailto:nicolas.pherensius123@gmail.com">nicolas.pherensius123@gmail.com</a> <button class="copy-btn" data-copy="nicolas.pherensius123@gmail.com" aria-label="Salin email">Salin</button></div>
+            <p><strong>Phone</strong></p>
+            <div class="contact-line"><a href="tel:081649359190">0816-4935-9190</a> <button class="copy-btn" data-copy="081649359190" aria-label="Salin nomor">Salin</button></div>
+            <p><strong>Alamat</strong></p>
+            <div class="contact-line">Jl. Kebon Jeruk No.1, Jakarta Pusat</div>
+          </div>
+          <div style="margin-top:12px"><a class="btn primary" href="#contact" aria-label="Kirim pesan">Kirim Pesan</a></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Bottom interactive name panel removed -->
+
+  <!-- Portfolio (placeholder agar sesuai navbar) -->
+  <section id="portfolio" class="section" aria-labelledby="portfolioHeading">
+    <div class="container">
+      <h2 id="portfolioHeading">Portfolio</h2>
+      <p class="lead">Kumpulan proyek dan pencapaian yang menunjukkan kemampuan teknis dan problem-solving skills</p>
+      
+      <div class="portfolio-controls">
+        <input id="portfolioSearch" class="input" type="search" placeholder="Cari proyek atau kata kunci..." aria-label="Cari portfolio" />
+        <div class="tags">
+          <button class="tag" data-filter="all">All</button>
+          <button class="tag" data-filter="project">Project</button>
+          <button class="tag" data-filter="research">Research</button>
+          <button class="tag" data-filter="achievement">Achievement</button>
+        </div>
+      </div>
+
+      <div class="grid portfolio-box" id="portfolioGrid">
+        <article class="card" data-tags="project ai" tabindex="0">
+          <h3 class="card-title">AI Minecraft Mod</h3>
+          <p class="card-summary">Proyek pengembangan mod yang menambahkan agen AI adaptif ke dalam permainan untuk mempelajari dan menanggapi pola pemain secara real-time.</p>
+          <p class="card-meta"><strong>Durasi:</strong> 3 bulan • <strong>Tech:</strong> Python, RL</p>
+          <div class="card-details" hidden>
+            <p>Teknologi: Python, modding API, dan library pembelajaran reinforcement learning ringan. Saya merancang loop reward sederhana yang mendorong agen belajar navigasi dan interaksi dengan objek permainan. Evaluasi dilakukan dengan simulasi skenario dan metrik waktu respons &amp; keberhasilan tugas. Hasil: agen mampu menyesuaikan strategi dasar, dan proyek menjadi dasar untuk eksperimen AI di lingkungan game.</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="project video" tabindex="0">
+          <h3 class="card-title">Video Clipper AI</h3>
+          <p class="card-summary">Pipeline otomatis yang menganalisis video panjang untuk menemukan momen menarik dan membuat klip singkat lengkap dengan thumbnail dan metadata.</p>
+          <p class="card-meta"><strong>Durasi:</strong> 4 bulan • <strong>Tech:</strong> Python, FFmpeg, ML</p>
+          <div class="card-details" hidden>
+            <p>Teknologi: ekstraksi fitur visual &amp; audio, model pembobotan momen (kombinasi rule-based + ML), dan pipeline backend untuk clipping &amp; enkoding. Saya menguji sistem pada dataset beragam dan menilai kualitas klip dengan metrik relevansi serta UAT bersama pengguna. Hasil: pengurangan waktu kurasi manual hingga 70% untuk contoh dataset, plus modul yang mudah diintegrasikan ke alur kerja kreator konten.</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="achievement olympiad" tabindex="0">
+          <h3 class="card-title">Olimpiade Sains - Medali Emas</h3>
+          <p class="card-summary">Peraih medali emas nasional dua kali dalam kompetisi sains, dengan fokus pada fisika eksperimen dan pemodelan teori.</p>
+          <p class="card-meta"><strong>Tahun:</strong> 20XX • <strong>Bidang:</strong> Fisika Eksperimen</p>
+          <div class="card-details" hidden>
+            <p>Pengalaman ini mencakup desain percobaan, analisis data, dan penyajian hasil di tingkat kompetisi. Melalui persiapan intensif, saya mengasuh kemampuan problem solving, perumusan hipotesis, dan dokumentasi ilmiah—keterampilan yang kemudian saya bawa ke proyek-proyek riset dan pengembangan mandiri.</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="research physics" tabindex="0">
+          <h3 class="card-title">Eksperimen Fisika Mandiri</h3>
+          <p class="card-summary">Serangkaian proyek eksperimen yang dirancang untuk memperdalam pemahaman konsep fisika lanjutan melalui pengamatan dan pengukuran langsung.</p>
+          <p class="card-meta"><strong>Durasi:</strong> ongoing • <strong>Output:</strong> dokumentasi eksperimen &amp; visualisasi</p>
+          <div class="card-details" hidden>
+            <p>Topik yang dijelajahi mencakup gelombang, osilasi, dan elektromagnetik. Setiap eksperimen didokumentasikan lengkap: tujuan, prosedur, pengukuran, dan visualisasi hasil. Proyek ini mengembangkan kemampuan analisis data dan komunikasi ilmiah—dokumentasi disusun sedemikian rupa sehingga dapat dijadikan referensi pengajaran atau portofolio teknis.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Message Us</h2>
+      <p class="lead">Kirim pesan kepada kami untuk informasi lebih lanjut tentang program dan layanan EduSphere</p>
+      
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" placeholder="Nama" required/>
+            <div class="field-error" id="err-name" aria-live="polite"></div>
+          </div>
+          <div class="row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@domain.com" required/>
+            <div class="field-error" id="err-email" aria-live="polite"></div>
+          </div>
+          <div class="row">
+            <label for="phone">No. HP</label>
+            <input id="phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" required/>
+            <div class="field-error" id="err-phone" aria-live="polite"></div>
+          </div>
+          <div class="row">
+            <label for="dob">Tanggal Lahir</label>
+            <input id="dob" name="dob" type="date" required/>
+            <div class="field-error" id="err-dob" aria-live="polite"></div>
+          </div>
+          <div class="row">
+            <label>Jenis Kelamin</label>
+            <fieldset class="gender">
+              <legend class="sr-only">Pilih jenis kelamin</legend>
+              <div class="inline">
+                <label><input type="radio" name="gender" value="Laki-Laki" required/> Laki-Laki</label>
+                <label><input type="radio" name="gender" value="Perempuan"/> Perempuan</label>
+              </div>
+            </fieldset>
+            <div class="field-error" id="err-gender" aria-live="polite"></div>
+          </div>
+          <div class="row">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" placeholder="Pesan" required></textarea>
+            <div class="field-error" id="err-message" aria-live="polite"></div>
+          </div>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+
+        <aside class="output" aria-live="polite">
+          <p class="muted" id="timeNow">Current time : -</p>
+          <div id="result">
+            <p><strong>Nama :</strong> -</p>
+            <p><strong>Email :</strong> -</p>
+            <p><strong>No. HP :</strong> -</p>
+            <p><strong>Tanggal Lahir :</strong> -</p>
+            <p><strong>Jenis Kelamin :</strong> -</p>
+            <p><strong>Pesan :</strong> -</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Edusphere --- Created by Nicolas Pherensius</p>
+    </div>
+  </footer>
+
+  <!-- Quick signup modal -->
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document">
+      <button class="close" id="modalClose" aria-label="Close">✕</button>
+      <h3>Daftar Cepat</h3>
+      <p>Isi data singkat untuk kami hubungi kembali.</p>
+      <form id="quickForm">
+        <div><label for="qname">Nama</label><input id="qname" name="qname" required/></div>
+        <div><label for="qemail">Email</label><input id="qemail" name="qemail" type="email" required/></div>
+        <div style="margin-top:10px"><button type="submit" class="btn primary">Kirim</button></div>
+      </form>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
